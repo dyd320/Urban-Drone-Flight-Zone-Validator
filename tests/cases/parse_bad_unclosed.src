@@ -1,0 +1,6 @@
+def Xform "World"
+{
+    def Sphere "Ball"
+    {
+        double radius = 1.0
+    }
