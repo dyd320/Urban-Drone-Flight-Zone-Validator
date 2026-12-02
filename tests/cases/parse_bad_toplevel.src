@@ -1,5 +1,0 @@
-def Sphere "Ball"
-{
-    double radius = 1.0
-}
-double size = 5

@@ -1,6 +1,0 @@
-def Xform "Drone1"
-{
-    double maxAltitude = 50
-    def Xform "WP1" { float3 xformOp:translate = (0, 20, 0) }
-    def Xform "WP2" { float3 xformOp:translate = (10, 80, 0) }
-}

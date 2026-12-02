@@ -1,6 +1,0 @@
-def Sphere "Ball"
-{
-    double radius = "abc"
-    float3 xformOp:translate = (1, 2)
-    foo mass = 5
-}

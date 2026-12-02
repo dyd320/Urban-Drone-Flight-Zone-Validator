@@ -1,4 +1,0 @@
-def Cube "BuildingA"
-{
-    double size = 4@0
-}
