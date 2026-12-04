@@ -1,0 +1,1 @@
+tests/sema/error_SAF005.usda:27:9: error[SAF005]: drone 'D1': waypoint WP01 at 3 m is closer than 5 m to the ground

@@ -1,0 +1,26 @@
+#usda 1.0
+def Scope "City"
+{
+    def Cube "BuildingA"
+    {
+        double size = 40
+        float3 xformOp:translate = (30, 20, 0)
+    }
+}
+def Scope "Routes"
+{
+    def Xform "R1"
+    {
+        def Xform "WP1" { float3 xformOp:translate = (0, 60, 0) }
+        def Xform "WP2" { float3 xformOp:translate = (60, 60, 0) }
+    }
+}
+def Scope "Drones"
+{
+    def Xform "D1"
+    {
+        double drone:maxAltitude = 100
+        double drone:safetyMargin = 5
+        rel drone:route = </Routes/R1>
+    }
+}

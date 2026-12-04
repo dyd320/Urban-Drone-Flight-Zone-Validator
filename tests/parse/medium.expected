@@ -1,0 +1,23 @@
+Program
+  Prim Scope "City"  4:1
+    Prim Cube "BuildingA"  6:5
+      Attr double size = 1
+      Attr float3 xformOp:translate = (60, 40, 20)
+      Attr float3 xformOp:scale = (20, 80, 20)
+  Prim Scope "Zones"  14:1
+    Prim Sphere "Airport"  16:5
+      Attr double radius = 50
+      Attr float3 xformOp:translate = (200, 0, 0)
+  Prim Scope "Routes"  23:1
+    Prim Xform "R1"  25:5
+      Prim Xform "WP01"  27:9
+        Attr float3 xformOp:translate = (0, 30, 0)
+      Prim Xform "WP02"  28:9
+        Attr float3 xformOp:translate = (40, 30, 60)
+      Prim Xform "WP03"  29:9
+        Attr float3 xformOp:translate = (120, 30, 60)
+  Prim Scope "Drones"  33:1
+    Prim Xform "D1"  35:5
+      Attr double drone:maxAltitude = 120
+      Attr double drone:safetyMargin = 5
+      Rel drone:route -> /Routes/R1

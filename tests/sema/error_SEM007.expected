@@ -1,0 +1,1 @@
+tests/sema/error_SEM007.usda:39:9: error[SEM007]: undefined path '/Routes/R9'

@@ -1,0 +1,1 @@
+tests/sema/error_SAF001.usda:27:9: error[SAF001]: drone 'D1': segment WP01 -> WP02 hits building 'BuildingA'

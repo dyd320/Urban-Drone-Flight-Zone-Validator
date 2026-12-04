@@ -1,0 +1,1 @@
+tests/sema/error_SEM006.usda:35:5: error[SEM006]: drone 'D1' is missing 'drone:maxAltitude'

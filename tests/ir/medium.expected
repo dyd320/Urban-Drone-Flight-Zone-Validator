@@ -1,0 +1,12 @@
+; Flight IR (world coordinates, meters)
+OBS   0  Tower    box min=(40,0,10) max=(60,20,30)
+ZONE  0  Stadium  box min=(180,-50,-20) max=(220,50,20)
+WP    0  (0,20,0)            ; A
+WP    1  (100,20,110)        ; B
+SEG   0  WP0 -> WP1  len=148.66
+ROUTE 0  R1  SEG0
+DRONE 0  D1  route=ROUTE0  max_alt=120  margin=5
+DRONE 1  D2  route=ROUTE0  max_alt=60  margin=5
+CHECK 0  SEG0 OBS0  drones=DRONE0,DRONE1
+; optimize: dead checks removed: 4 -> 2
+; optimize: common checks merged: 2 -> 1

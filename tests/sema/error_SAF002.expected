@@ -1,0 +1,1 @@
+tests/sema/error_SAF002.usda:27:9: error[SAF002]: drone 'D1': segment WP01 -> WP02 passes within 5 m of building 'BuildingA'

@@ -1,0 +1,5 @@
+Program
+  Prim Scope "City"  2:1
+    Prim Cube "BuildingA"  4:5
+      Attr double size = 40
+      Attr float3 xformOp:translate = (30, 20, 0)

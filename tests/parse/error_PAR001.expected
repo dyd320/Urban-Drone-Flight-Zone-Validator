@@ -1,0 +1,1 @@
+tests/parse/error_PAR001.usda:6:21: error[PAR001]: expected '=' but found '1'

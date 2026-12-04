@@ -1,0 +1,9 @@
+; Flight IR (world coordinates, meters)
+OBS   0  BuildingA  box min=(10,0,-20) max=(50,40,20)
+WP    0  (0,60,0)            ; WP1
+WP    1  (60,60,0)           ; WP2
+SEG   0  WP0 -> WP1  len=60
+ROUTE 0  R1  SEG0
+DRONE 0  D1  route=ROUTE0  max_alt=100  margin=5
+; optimize: dead checks removed: 1 -> 0
+; optimize: common checks merged: 0 -> 0
