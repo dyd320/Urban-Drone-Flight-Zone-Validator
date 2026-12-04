@@ -8,12 +8,14 @@
 It also checks that every code in docs/errors.md is produced by some test, and that
 no test produces a code that is missing from docs/errors.md.
 
-Usage:  python3 tests/run_tests.py            run the tests
-        python3 tests/run_tests.py --update   rewrite the .expected files (check them by hand!)
+Usage:  python tests/run_tests.py            run the tests
+        python tests/run_tests.py --update   rewrite the .expected files (check them by hand!)
+(Use python3 instead of python if that is the name on your computer.)
 """
 import glob
 import os
 import re
+import shutil
 import subprocess
 import sys
 
@@ -22,8 +24,16 @@ PHASES = ("lex", "parse", "sema", "ir")
 CODE_RE = re.compile(r"error\[(\w+)\]")
 
 
+# Through run.sh when a shell is available (Git Bash, Linux, macOS), so run.sh itself is tested.
+# Without a shell (Windows PowerShell or cmd), run src/main.py with this same Python.
+if shutil.which("sh"):
+    COMMAND = ["sh", "run.sh"]
+else:
+    COMMAND = [sys.executable, os.path.join("src", "main.py")]
+
+
 def run(phase, path):
-    r = subprocess.run(["sh", "run.sh", "--phase", phase, path], cwd=ROOT, check=False,
+    r = subprocess.run(COMMAND + ["--phase", phase, path], cwd=ROOT, check=False,
                        capture_output=True, text=True, encoding="utf-8", errors="replace")
     return r.returncode, r.stdout, r.stderr
 

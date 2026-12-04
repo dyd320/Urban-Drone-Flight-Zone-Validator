@@ -5,7 +5,7 @@
 2. Optimization: on random valid programs, the safety errors found on the optimized IR
    must be exactly the same as on the unoptimized IR.
 
-Usage: python3 tests/fuzz.py [iterations]
+Usage: python tests/fuzz.py [iterations]   (or python3)
 """
 import glob
 import os
