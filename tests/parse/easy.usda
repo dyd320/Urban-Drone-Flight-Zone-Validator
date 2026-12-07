@@ -1,0 +1,9 @@
+#usda 1.0
+def Scope "City"
+{
+    def Cube "BuildingA"
+    {
+        double size = 40
+        float3 xformOp:translate = (30, 20, 0)
+    }
+}

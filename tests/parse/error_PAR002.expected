@@ -1,0 +1,1 @@
+tests/parse/error_PAR002.usda:8:1: error[PAR002]: unexpected end of file, expected an attribute, 'rel', 'def' or '}'
