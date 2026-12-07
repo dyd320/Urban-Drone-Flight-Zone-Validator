@@ -34,21 +34,13 @@ in `src/optimize.py` (lecture 05).
    and every test failed: Python 3.8 and 3.9 have a built-in module called `parser`, which is
    imported before our `src/parser.py`. We renamed it `usd_parser.py` and now run the tests
    on Python 3.8, 3.9, 3.10 and 3.13.
-2. **A test that did not test anything.** The AI's first test for SAF003 (entering a no-fly
-   zone) put the route 67 m from the centre of a zone with radius 50 m, so the route never
-   entered it and the "expected error" never appeared. `run_tests.py` failed; we computed the
-   distance by hand, saw the mistake and moved the waypoint to (200, 30, 0), inside the zone.
-3. **An optimization that changed the answer.** The AI first proposed merging two segments
+2. **An optimization that changed the answer.** The AI first proposed merging two segments
    that lie on one straight line. But then an error on the second segment is reported at the
    first segment's waypoint, so the result is not the same as without optimization, and an
    optimization must never change the result. We replaced it with merging
    common checks (several drones that share a route test the same segment against the same
    obstacle only once, like common subexpression elimination), and `tests/fuzz.py` now
    checks on random programs that the optimized and unoptimized results are identical.
-4. **Windows.** `run.sh` called `python3`, which does not exist with the python.org installer
-   on Windows, and printing an emoji crashed on a Korean Windows (the console uses cp949).
-   We found both by running on our own computers: `run.sh` now falls back to `python`, and
-   `main.py` always prints UTF-8.
 
 ## 4. How we tested
 
