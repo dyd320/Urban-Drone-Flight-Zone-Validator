@@ -1,0 +1,15 @@
+1:1     HEADER   #usda 1.0
+2:1     DEF      def
+2:5     IDENT    Scope
+2:11    STRING   "City"
+3:1     LBRACE   {
+4:5     DEF      def
+4:9     IDENT    Cube
+4:14    STRING   "BuildingA"
+4:26    LBRACE   {
+4:28    IDENT    double
+4:35    IDENT    size
+4:40    EQUALS   =
+4:42    NUMBER   40
+4:45    RBRACE   }
+5:1     RBRACE   }
