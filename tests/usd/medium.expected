@@ -1,0 +1,104 @@
+#usda 1.0
+(
+    defaultPrim = "World"
+    metersPerUnit = 1
+    upAxis = "Y"
+)
+
+def Xform "World"
+{
+    def Scope "City"
+    {
+        def Cube "Tower"
+        {
+            double size = 1
+            float3 xformOp:translate = (50,10,20)
+            float3 xformOp:scale = (20,20,20)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            color3f[] primvars:displayColor = [(0.6,0.6,0.65)]
+        }
+    }
+    def Scope "Zones"
+    {
+        def Cube "Stadium"
+        {
+            double size = 1
+            float3 xformOp:translate = (200,0,0)
+            float3 xformOp:scale = (40,100,40)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            color3f[] primvars:displayColor = [(1,0.5,0.1)]
+            float[] primvars:displayOpacity = [0.3]
+        }
+    }
+    def Scope "Flights"
+    {
+        def Xform "D1"
+        {
+            def Scope "Path"
+            {
+                def BasisCurves "Seg0_A_B"
+                {
+                    uniform token type = "linear"
+                    int[] curveVertexCounts = [2]
+                    point3f[] points = [(0,20,0), (100,20,110)]
+                    float[] widths = [1.5] (interpolation = "constant")
+                    color3f[] primvars:displayColor = [(0.1,0.7,0.2)]
+                    custom string validator:status = "ok"
+                }
+            }
+            def Scope "Waypoints"
+            {
+                def Sphere "A"
+                {
+                    double radius = 2
+                    float3 xformOp:translate = (0,20,0)
+                    uniform token[] xformOpOrder = ["xformOp:translate"]
+                    color3f[] primvars:displayColor = [(0.1,0.7,0.2)]
+                    custom string validator:status = "ok"
+                }
+                def Sphere "B"
+                {
+                    double radius = 2
+                    float3 xformOp:translate = (100,20,110)
+                    uniform token[] xformOpOrder = ["xformOp:translate"]
+                    color3f[] primvars:displayColor = [(0.1,0.7,0.2)]
+                    custom string validator:status = "ok"
+                }
+            }
+        }
+        def Xform "D2"
+        {
+            def Scope "Path"
+            {
+                def BasisCurves "Seg0_A_B"
+                {
+                    uniform token type = "linear"
+                    int[] curveVertexCounts = [2]
+                    point3f[] points = [(0,20,0), (100,20,110)]
+                    float[] widths = [1.5] (interpolation = "constant")
+                    color3f[] primvars:displayColor = [(0.1,0.7,0.2)]
+                    custom string validator:status = "ok"
+                }
+            }
+            def Scope "Waypoints"
+            {
+                def Sphere "A"
+                {
+                    double radius = 2
+                    float3 xformOp:translate = (0,20,0)
+                    uniform token[] xformOpOrder = ["xformOp:translate"]
+                    color3f[] primvars:displayColor = [(0.1,0.7,0.2)]
+                    custom string validator:status = "ok"
+                }
+                def Sphere "B"
+                {
+                    double radius = 2
+                    float3 xformOp:translate = (100,20,110)
+                    uniform token[] xformOpOrder = ["xformOp:translate"]
+                    color3f[] primvars:displayColor = [(0.1,0.7,0.2)]
+                    custom string validator:status = "ok"
+                }
+            }
+        }
+    }
+}

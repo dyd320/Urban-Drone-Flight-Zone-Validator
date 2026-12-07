@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="539.45" font-family="sans-serif" font-size="12">
+<rect width="800" height="539.45" fill="white"/>
+<rect x="170.91" y="138.18" width="65.45" height="65.45" fill="#9999a6"/>
+<text x="170.91" y="134.18">Tower</text>
+<rect x="629.09" y="40" width="130.91" height="130.91" fill="#ff801a" fill-opacity="0.3"/>
+<text x="629.09" y="36">Stadium</text>
+<text x="46" y="99.45">A</text>
+<text x="373.27" y="459.45">B</text>
+<text x="46" y="99.45">A</text>
+<text x="373.27" y="459.45">B</text>
+<line x1="40" y1="105.45" x2="367.27" y2="465.45" stroke="#1ab233" stroke-width="3"/>
+<circle cx="40" cy="105.45" r="4" fill="#1ab233"/>
+<circle cx="367.27" cy="465.45" r="4" fill="#1ab233"/>
+<line x1="40" y1="105.45" x2="367.27" y2="465.45" stroke="#1ab233" stroke-width="3"/>
+<circle cx="40" cy="105.45" r="4" fill="#1ab233"/>
+<circle cx="367.27" cy="465.45" r="4" fill="#1ab233"/>
+<text x="40" y="503.45">top view (x right, z down), green = safe, red = failed check</text>
+<text x="40" y="521.45">all checks passed</text>
+</svg>

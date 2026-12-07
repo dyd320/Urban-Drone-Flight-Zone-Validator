@@ -1,0 +1,87 @@
+#usda 1.0
+(
+    defaultPrim = "World"
+    metersPerUnit = 1
+    upAxis = "Y"
+)
+
+def Xform "World"
+{
+    def Scope "City"
+    {
+        def Cube "BuildingA"
+        {
+            double size = 1
+            float3 xformOp:translate = (60,40,20)
+            float3 xformOp:scale = (20,80,20)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            color3f[] primvars:displayColor = [(0.6,0.6,0.65)]
+        }
+    }
+    def Scope "Zones"
+    {
+        def Sphere "Airport"
+        {
+            double radius = 50
+            float3 xformOp:translate = (200,0,0)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+            color3f[] primvars:displayColor = [(1,0.5,0.1)]
+            float[] primvars:displayOpacity = [0.3]
+        }
+    }
+    def Scope "Flights"
+    {
+        def Xform "D1"
+        {
+            def Scope "Path"
+            {
+                def BasisCurves "Seg0_WP01_WP02"
+                {
+                    uniform token type = "linear"
+                    int[] curveVertexCounts = [2]
+                    point3f[] points = [(0,30,0), (120,30,40)]
+                    float[] widths = [1.5] (interpolation = "constant")
+                    color3f[] primvars:displayColor = [(0.9,0.1,0.1)]
+                    custom string validator:status = "SAF001 hits building 'BuildingA'"
+                }
+                def BasisCurves "Seg1_WP02_WP03"
+                {
+                    uniform token type = "linear"
+                    int[] curveVertexCounts = [2]
+                    point3f[] points = [(120,30,40), (120,30,60)]
+                    float[] widths = [1.5] (interpolation = "constant")
+                    color3f[] primvars:displayColor = [(0.1,0.7,0.2)]
+                    custom string validator:status = "ok"
+                }
+            }
+            def Scope "Waypoints"
+            {
+                def Sphere "WP01"
+                {
+                    double radius = 2
+                    float3 xformOp:translate = (0,30,0)
+                    uniform token[] xformOpOrder = ["xformOp:translate"]
+                    color3f[] primvars:displayColor = [(0.1,0.7,0.2)]
+                    custom string validator:status = "ok"
+                }
+                def Sphere "WP02"
+                {
+                    double radius = 2
+                    float3 xformOp:translate = (120,30,40)
+                    uniform token[] xformOpOrder = ["xformOp:translate"]
+                    color3f[] primvars:displayColor = [(0.1,0.7,0.2)]
+                    custom string validator:status = "ok"
+                }
+                def Sphere "WP03"
+                {
+                    double radius = 2
+                    float3 xformOp:translate = (120,30,60)
+                    uniform token[] xformOpOrder = ["xformOp:translate"]
+                    color3f[] primvars:displayColor = [(0.1,0.7,0.2)]
+                    custom string validator:status = "ok"
+                }
+            }
+        }
+    }
+}
+tests/usd/error.usda:27:9: error[SAF001]: drone 'D1': segment WP01 -> WP02 hits building 'BuildingA'

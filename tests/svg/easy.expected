@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="430.8" font-family="sans-serif" font-size="12">
+<rect width="800" height="430.8" fill="white"/>
+<rect x="184" y="212.8" width="57.6" height="57.6" fill="#9999a6"/>
+<text x="184" y="208.8">BuildingA</text>
+<circle cx="616" cy="184" r="144" fill="#ff801a" fill-opacity="0.3"/>
+<text x="472" y="36">Airport</text>
+<text x="46" y="178">WP01</text>
+<text x="161.2" y="350.8">WP02</text>
+<text x="391.6" y="350.8">WP03</text>
+<line x1="40" y1="184" x2="155.2" y2="356.8" stroke="#1ab233" stroke-width="3"/>
+<line x1="155.2" y1="356.8" x2="385.6" y2="356.8" stroke="#1ab233" stroke-width="3"/>
+<circle cx="40" cy="184" r="4" fill="#1ab233"/>
+<circle cx="155.2" cy="356.8" r="4" fill="#1ab233"/>
+<circle cx="385.6" cy="356.8" r="4" fill="#1ab233"/>
+<text x="40" y="394.8">top view (x right, z down), green = safe, red = failed check</text>
+<text x="40" y="412.8">all checks passed</text>
+</svg>
