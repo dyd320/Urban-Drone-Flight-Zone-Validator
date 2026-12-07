@@ -107,5 +107,5 @@ docs/AI_USAGE.md       AI usage report
 
 | Member | Parts |
 |--------|-------|
-| A (dyd320) | lexer, parser, AST, `main.py`, optimization, backend, test scripts, README, language spec |
-| B (YeonjunNam) | symbol table, semantic analysis, geometry, IR, safety checks, `docs/errors.md` |
+| Park Jaeyong (dyd320) | lexer, parser, AST, `main.py`, optimization, backend, test scripts, README, language spec |
+| Nam Yeonjun (YeonjunNam) | symbol table, semantic analysis, geometry, IR, safety checks, `docs/errors.md` |

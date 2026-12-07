@@ -1,6 +1,6 @@
 # AI Usage Report
 
-Team 15, Urban Drone Flight Zone Validator. A = dyd320, B = YeonjunNam.
+Team 15, Urban Drone Flight Zone Validator: Park Jaeyong (dyd320) and Nam Yeonjun (YeonjunNam).
 
 ## 1. Tools and where we used them
 
@@ -9,11 +9,11 @@ topic (drones flying over a city described in USD) and the split of the work our
 
 | Phase / part | What the AI did | What we did |
 |--------------|-----------------|-------------|
-| Planning | turned our idea into a language spec, an error-code list and a project guide | chose the topic, the four groups (`City`, `Zones`, `Routes`, `Drones`) and the A/B split |
-| Lexer, parser (A) | wrote the first version of the regular expressions and the recursive-descent functions | checked the grammar is LL(1) (FIRST sets of `body`), checked tokens by hand on `tests/lex/medium.usda` |
-| Symbol table, semantics (B) | wrote the schema table and the two-pass symbol table | checked every SEM code with its own test program |
+| Planning | turned our idea into a language spec, an error-code list and a project guide | chose the topic, the four groups (`City`, `Zones`, `Routes`, `Drones`) and how we split the work |
+| Lexer, parser (Jaeyong) | wrote the first version of the regular expressions and the recursive-descent functions | checked the grammar is LL(1) (FIRST sets of `body`), checked tokens by hand on `tests/lex/medium.usda` |
+| Symbol table, semantics (Yeonjun) | wrote the schema table and the two-pass symbol table | checked every SEM code with its own test program |
 | IR, optimization, safety | wrote the IR classes, the slab test and the two optimizations | checked the numbers of the example program by hand (section 4) |
-| Backend (A) | wrote the USD and SVG writers | opened the scenes and checked them with Pixar's OpenUSD library |
+| Backend (Jaeyong) | wrote the USD and SVG writers | opened the scenes and checked them with Pixar's OpenUSD library |
 | Tests and docs | wrote test programs, `run_tests.py`, `fuzz.py`, first drafts of the docs | ran everything on our own Windows computer and reported what failed; reviewed the docs |
 
 ## 2. An example where the AI helped
@@ -61,5 +61,5 @@ in `src/optimize.py` (lecture 05).
 
 ## 5. Files we can explain line by line
 
-- **A (dyd320):** `src/lexer.py` and `src/usd_parser.py`.
-- **B (YeonjunNam):** (B adds this line)
+- **Park Jaeyong (dyd320):** `src/lexer.py` and `src/usd_parser.py`.
+- **Nam Yeonjun (YeonjunNam):** (Yeonjun adds this line)
