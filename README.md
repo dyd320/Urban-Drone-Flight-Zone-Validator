@@ -48,7 +48,7 @@ tests/sema/error_SAF001.usda:27:9: error[SAF001]: drone 'D1': segment WP01 -> WP
 ### Backend (bonus)
 
 ```
-./run.sh --phase usd tests/sema/easy.usda > city.usda   # open in usdview, Blender, ...
+./run.sh --phase usd tests/sema/easy.usda > city.usda   # open in any OpenUSD viewer
 ./run.sh --phase svg tests/sema/easy.usda > city.svg    # open in a web browser
 ```
 
