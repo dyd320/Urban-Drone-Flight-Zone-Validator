@@ -1,0 +1,1 @@
+tests/sema/error_SAF004.usda:28:9: error[SAF004]: drone 'D1': waypoint WP02 at 150 m exceeds max altitude 120 m

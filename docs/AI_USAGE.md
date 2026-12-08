@@ -62,4 +62,4 @@ in `src/optimize.py` (lecture 05).
 ## 5. Files we can explain line by line
 
 - **Park Jaeyong (dyd320):** `src/lexer.py` and `src/usd_parser.py`.
-- **Nam Yeonjun (YeonjunNam):** (Yeonjun adds this line)
+- **Nam Yeonjun (YeonjunNam):** `src/sema.py` and `src/safety.py`.

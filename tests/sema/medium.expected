@@ -1,0 +1,13 @@
+/Drones         group     3:1
+/Drones/D1      drone     5:5   route -> /Routes/R1
+/Drones/D2      drone     11:5   route -> /Routes/R1
+/City           group     19:1
+/City/Tower     building  21:5
+/Zones          group     28:1
+/Zones/Stadium  zone      30:5
+/Routes         group     37:1
+/Routes/R1      route     39:5
+/Routes/R1/A    waypoint  41:9
+/Routes/R1/B    waypoint  42:9
+OK: drone D1 can fly route R1
+OK: drone D2 can fly route R1

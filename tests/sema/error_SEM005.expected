@@ -1,0 +1,1 @@
+tests/sema/error_SEM005.usda:6:5: error[SEM005]: Sphere is not allowed in City (allowed: Cube)

@@ -1,0 +1,1 @@
+tests/sema/error_SEM003.usda:18:9: error[SEM003]: 'radius' must be positive, got -3

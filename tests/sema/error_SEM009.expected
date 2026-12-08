@@ -1,0 +1,1 @@
+tests/sema/error_SEM009.usda:6:5: error[SEM009]: invalid name 'Tower-1' (use letters, digits and _)

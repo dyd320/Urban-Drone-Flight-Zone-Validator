@@ -1,0 +1,41 @@
+#usda 1.0
+# city map, routes and drones in one file
+
+def Scope "City"
+{
+    def Cube "BuildingA"
+    {
+        double hieght = 1
+        float3 xformOp:translate = (60, 40, 20)
+        float3 xformOp:scale = (20, 80, 20)
+    }
+}
+
+def Scope "Zones"
+{
+    def Sphere "Airport"
+    {
+        double radius = 50
+        float3 xformOp:translate = (200, 0, 0)
+    }
+}
+
+def Scope "Routes"
+{
+    def Xform "R1"
+    {
+        def Xform "WP01" { float3 xformOp:translate = (0, 30, 0) }
+        def Xform "WP02" { float3 xformOp:translate = (40, 30, 60) }
+        def Xform "WP03" { float3 xformOp:translate = (120, 30, 60) }
+    }
+}
+
+def Scope "Drones"
+{
+    def Xform "D1"
+    {
+        double drone:maxAltitude = 120
+        double drone:safetyMargin = 5
+        rel drone:route = </Routes/R1>
+    }
+}

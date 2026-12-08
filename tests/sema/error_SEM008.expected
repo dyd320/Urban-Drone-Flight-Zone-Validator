@@ -1,0 +1,1 @@
+tests/sema/error_SEM008.usda:39:9: error[SEM008]: '/City/BuildingA' is a building, not a route

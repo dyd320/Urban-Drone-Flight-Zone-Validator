@@ -1,0 +1,1 @@
+tests/sema/error_SEM002.usda:9:9: error[SEM002]: 'xformOp:translate' is float3 (3 numbers) but the value is a number

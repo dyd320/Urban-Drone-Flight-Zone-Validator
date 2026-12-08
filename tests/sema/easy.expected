@@ -1,0 +1,12 @@
+/City            group     4:1
+/City/BuildingA  building  6:5
+/Zones           group     14:1
+/Zones/Airport   zone      16:5
+/Routes          group     23:1
+/Routes/R1       route     25:5
+/Routes/R1/WP01  waypoint  27:9
+/Routes/R1/WP02  waypoint  28:9
+/Routes/R1/WP03  waypoint  29:9
+/Drones          group     33:1
+/Drones/D1       drone     35:5   route -> /Routes/R1
+OK: drone D1 can fly route R1

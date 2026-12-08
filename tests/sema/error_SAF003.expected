@@ -1,0 +1,1 @@
+tests/sema/error_SAF003.usda:28:9: error[SAF003]: drone 'D1': segment WP02 -> WP03 enters no-fly zone 'Airport'

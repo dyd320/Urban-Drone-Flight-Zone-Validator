@@ -1,0 +1,1 @@
+tests/sema/error_SEM004.usda:8:9: error[SEM004]: unknown attribute 'hieght' for a building
